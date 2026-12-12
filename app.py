@@ -25,7 +25,7 @@ coches = [
         "aceleracion_0_100":3.0,
         "velocidad_max":350,
         "precio_eur":1300000,
-        "imagen":"https://png.pngtree.com/png-vector/20240715/ourmid/pngtree-sleek-and-powerful-ferrari-laferrari-png-image_12997786.png"
+        "imagen":"https://pngimg.com/uploads/ferrari/ferrari_PNG10654.png"
     },
     {
         "marca":"Ford",
